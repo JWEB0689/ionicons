@@ -53,7 +53,7 @@
     "prettier.dry-run": "npm run prettier.base -- --list-different",
     "start": "run-s build.files start.stencil",
     "start.stencil": "stencil build --dev --watch --serve",
-    "test": "run-s test.spec",
+    "test": "npm run test.spec",
     "test.spec": "jest",
     "test.e2e": "playwright test",
     "test.e2e.install": "playwright install && playwright install-deps"
